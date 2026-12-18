@@ -12,9 +12,25 @@ To write a Python program to check whether the string `"google"` is a **palindro
 4. Execute the program.
 
 ## 🧾 Program
+Name: Sujan S
 
-Add code here
+Reg No: 26018145
+
+```python
+text = "google"
+reversed_text = text[::-1]
+
+if text == reversed_text:
+    print(text, "is a palindrome.")
+else:
+    print(text, "is not a palindrome.")
+```
 
 ## Output
 
+```text
+google is not a palindrome.
+```
+
 ## Result
+The program reverses `"google"` using string slicing `[::-1]` and verifies that it is not a palindrome.
