@@ -11,7 +11,7 @@ To write a Python program that calculates the **sum of all elements** in a list.
 ## 🧾 Program
 Name: Sujan S
 
-Reg No: 260118145
+Reg No: 26018145
 ```python
 numbers = [10, 20, 30, 40, 50]
 total = sum(numbers)
